@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyHub - Learn & Achieve</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    color: #60a5fa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #facc15;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+section {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 260px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.card h3 {
+    color: #1d4ed8;
+    margin-bottom: 12px;
+}
+
+.card button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.login {
+    max-width: 350px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.login input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer span {
+    color: #60a5fa;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>StudyHub</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Subjects</a>
+        <a href="#tests">Tests</a>
+        <a href="#login">Login</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h2>Welcome to StudyHub</h2>
+    <p>Your free destination for NEET & JEE preparation.</p>
+    <p>Learn Physics. Practice Questions. Achieve Your Dreams.</p>
+    <button onclick="document.getElementById('courses').scrollIntoView()">
+        Start Learning
+    </button>
+</div>
+
+<section id="courses">
+    <h2>Explore Subjects</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Physics</h3>
+            <p>Chapter-wise Physics previous year questions.</p>
+            <button onclick="alert('Physics section coming soon!')">
+                Explore
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Chemistry</h3>
+            <p>Prepare with important questions and practice.</p>
+            <button onclick="alert('Chemistry section coming soon!')">
+                Explore
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Mathematics</h3>
+            <p>Improve your problem-solving skills for JEE.</p>
+            <button onclick="alert('Mathematics section coming soon!')">
+                Explore
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section id="tests">
+    <h2>Practice Tests</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>NEET Practice</h3>
+            <p>Test your Physics preparation.</p>
+            <button onclick="alert('NEET tests coming soon!')">
+                Start Test
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>JEE Practice</h3>
+            <p>Challenge yourself with JEE questions.</p>
+            <button onclick="alert('JEE tests coming soon!')">
+                Start Test
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="login">
+    <h2>Student Login</h2>
+    <div class="login">
+        <input type="text" id="studentName"
+               placeholder="Enter your name">
+        <button onclick="loginStudent()">Login</button>
+        <p id="welcome"></p>
+    </div>
+</section>
+
+<footer>
+    <h2>StudyHub</h2>
+    <p>Free Education for Every Student.</p>
+    <br>
+    <p>Founder & Creator: <span>Chiranjeevi.C</span></p>
+    <p>© 2026 StudyHub. All Rights Reserved.</p>
+</footer>
+
+<script>
+function loginStudent() {
+    let name = document.getElementById("studentName").value;
+
+    if (name.trim() === "") {
+        alert("Please enter your name!");
+        return;
+    }
+
+    document.getElementById("welcome").innerText =
+        "Welcome to StudyHub, " + name + "!";
+}
+</script>
+
+</body>
+</html>
